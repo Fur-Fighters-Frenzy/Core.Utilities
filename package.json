@@ -1,0 +1,22 @@
+{
+  "name": "validosik.core.utilities",
+  "displayName": "Core Utilities (Hashing)",
+  "version": "0.0.1",
+  "unity": "6000.0",
+  "description": "Lightweight hashing helpers and low-level utilities for Unity projects: simple APIs for fast hash computation and byte/bit handling.",
+  "author": {
+    "name": "validosik"
+  },
+  "dependencies": {},
+  "keywords": [
+    "hash",
+    "hashing",
+    "utilities",
+    "byte",
+    "bit",
+    "checksum",
+    "unity",
+    "helpers",
+    "tools"
+  ]
+}
